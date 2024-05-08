@@ -1,10 +1,8 @@
 # Description
 
-Please include a summary of the changes and the related issue(s).  
-Please include relevant motivation and context, with a screenshot if necessary.  
-Please include a link to the live site, where the change is implemented.  
+Closed issue [#115](https://github.com/fdnd-agency/cmd/issues/115) and cleaned up non-functional and duplicate code.
 
-Fixes # (issue)
+https://grote-themas-ivar.vercel.app/
 
 ## Type of change
 
